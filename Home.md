@@ -2,4 +2,4 @@
 
 This will be your central hub for all documentation and reference material for working with One Day Labs.
 
-[Getting started with Git](git-basics)
+[Getting started with Git](GitHub-Basics)
